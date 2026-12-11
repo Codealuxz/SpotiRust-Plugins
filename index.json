@@ -1,0 +1,546 @@
+{
+  "format": 1,
+  "generated": "2026-12-11T07:54:07+00:00",
+  "plugins": [
+    {
+      "id": "arrondis",
+      "name": "Arrondis",
+      "version": "1.0.1",
+      "author": "Codealuxz",
+      "description": "Règle l'arrondi de tous les coins de l'interface d'un seul curseur : carré net, doux, ou tout en bulles.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "16fb871b6a6cad86fb6419667f685a15bc5b0a6e694a51ddd9bae83556201eab",
+          "size": 4163
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "b13fb21a6fc296c457cc0132c7ddcf6289ee116ad5f41e8b3efae14065ccc2ba",
+          "size": 244
+        }
+      ]
+    },
+    {
+      "id": "bitcrusher",
+      "name": "Bitcrusher",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Le son d'une vieille console : moins de bits, moins d'échantillons, du grain à volonté.",
+      "homepage": null,
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "28d2fd6f8df224ca07f91f23aca24ce89db8e4b7ede2f5ed42a74d625072bdb7",
+          "size": 53479
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "16c9f199cec5e85d3dae7cffdc0f8a88f65c8f7f8394ae32df092eb8abdacbe7",
+          "size": 234
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Double chaque voix d'un léger décalage qui ondule : le son s'épaissit et s'élargit, comme plusieurs guitares jouant ensemble.",
+      "homepage": null,
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "cbfb79eaa5ec798c7b1b144b7f31e6a22fceff5559c830034feeaaea9279700d",
+          "size": 60537
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "55d8b000de2d2538b5fd45f93c1a91f5cf56b683847961d53092d5ab22d801ef",
+          "size": 265
+        }
+      ]
+    },
+    {
+      "id": "compresseur",
+      "name": "Compresseur",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Rapproche les passages doux et les passages forts : tout s'entend au même niveau, idéal la nuit ou dans le bruit.",
+      "homepage": null,
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "f6ac2e8ec655045ca5bed8df0560915e6f74ad0e22fd435347f4157fcb88ad1d",
+          "size": 56709
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "d1a98a2a15d58b5cb3d84bf22d8be0a970db59f0ec6913dd54c9646782247a70",
+          "size": 261
+        }
+      ]
+    },
+    {
+      "id": "coup-de-de",
+      "name": "Coup de dé",
+      "version": "1.0.1",
+      "author": "Codealuxz",
+      "description": "Un bouton qui lance un titre au hasard parmi tous tes titres likés, même ceux que tu as oubliés.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "84c4e6e2c7b2a4e5c480d71f1332fea1cdf1c1e4aee381fbd43a353b8c5df813",
+          "size": 1563
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "52d73a51cd8375245808b79da49f1da2d60bae7e1eece5bfb0b04a6488cf175c",
+          "size": 242
+        }
+      ]
+    },
+    {
+      "id": "doublons",
+      "name": "Doublons",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Passe tes playlists au crible : le même titre ajouté deux fois, ou deux versions du même morceau. Un clic retire la copie en trop.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "472de09632fb4aaf876a56b472e93004c4d96936d866d2f02bf7fabcc6552869",
+          "size": 8072
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "e3e54c8fd564bd330f38827fb0085780c9933975a86210057c048d52e6be6476",
+          "size": 271
+        }
+      ]
+    },
+    {
+      "id": "echo-ping-pong",
+      "name": "Écho ping-pong",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Un écho qui rebondit de gauche à droite, calé en millisecondes, avec un retour assombri à chaque passage.",
+      "homepage": null,
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "d491a3ecd9114ca09e0ea8764da7e18bdbed1714fd8e90637862331a9c9ca44d",
+          "size": 54448
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "dbc3c34da690c4aef04bf7975b2803a8d9a6993bc2abb65def9e561444dac508",
+          "size": 262
+        }
+      ]
+    },
+    {
+      "id": "egaliseur-piece",
+      "name": "Égaliseur de pièce",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Corrige le son de ta pièce et de tes enceintes à l'oreille : SpotiRust joue un son par bande, tu règles jusqu'à ce qu'elles sonnent toutes aussi fort.",
+      "homepage": null,
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "eabfd52ef058051cbd8cd5fee15784842d15ee887b26dc6a15a1a95e5721b809",
+          "size": 69532
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "f00287126c0dd4b32db1c8e6127196126c670a98207d7aeca1e8e18b525304eb",
+          "size": 4957
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "349d7d4ca33852c17abdcbdacfab9440670ac742d72c7435bb563e153a03e0b0",
+          "size": 338
+        }
+      ]
+    },
+    {
+      "id": "elargisseur",
+      "name": "Élargisseur",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Écarte la stéréo sans toucher aux basses : la voix reste au centre, les guitares et les nappes s'ouvrent autour de toi.",
+      "homepage": null,
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "a83b5febbbb03af9df1d6e500f77d28e725a1060f8e7ff6d95f262db9c8db72c",
+          "size": 52917
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "9eb09c661a8ee26312fe6cbb95a25e57f952d9d0b329cfbd2fc9bb6f9e8cd298",
+          "size": 269
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "name": "Mode focus",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Un bouton (ou Alt+F) range le menu et le panneau latéral : il ne reste que la page et la barre de lecture.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "39f8c06af58b2f88a3b5470f8cc64fa85b34172f2fb74f4844d409cd504e7a6c",
+          "size": 1606
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "4c88176d34886ee4e213ec5245930952f5ab39518633cb40f01b902a18661e72",
+          "size": 244
+        }
+      ]
+    },
+    {
+      "id": "fond-anime",
+      "name": "Fond animé",
+      "version": "1.1.0",
+      "author": "Codealuxz",
+      "description": "Derrière la page, au choix : des bulles floues aux couleurs de la pochette, ou la pochette elle-même, floutée, qui tourne lentement et change à chaque titre.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "e11715da8214b15561a57961ff837f025574d23e3bade60d799f256551e5f492",
+          "size": 5631
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "61dde6195a3698b262d900135ceeeb0112c8c758e2afac6273273fa10d3381f2",
+          "size": 304
+        }
+      ]
+    },
+    {
+      "id": "lofi",
+      "name": "Lo-fi",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Ta musique sur une vieille cassette : bande étroite, pleurage, saturation et souffle. Ajoute un bouton dans la barre de lecture pour l'allumer d'un clic.",
+      "homepage": null,
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "874fa7986b018ad80b16a8d9063f2e60e4e60d4ae1a3f61192e1b9de2bbe4c02",
+          "size": 64612
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "b94bb03e7774dda8eca0c606f2e45e65b33457cbaccd31a08aac47d9ccce70b7",
+          "size": 1012
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "325246785733362a782de92ded4097c28a0eae3f76234cc845dae4ec981f2286",
+          "size": 336
+        },
+        {
+          "path": "style.css",
+          "sha256": "5e987c7aac21c47554b5e285e5bf920d4c3a9b4c14a43758e0018c2d35f7ec39",
+          "size": 69
+        }
+      ]
+    },
+    {
+      "id": "mode-dj",
+      "name": "Mode DJ",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Mesure en direct le tempo et la tonalité du titre en cours (notation Camelot), les retient, et propose parmi les titres déjà analysés ceux qui s'enchaînent bien.",
+      "homepage": null,
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "bd7e056b65138c3331fd8c20ab215650f8a98a1735a59b20a4709bc4d228935c",
+          "size": 77022
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "3a1cff19e1168f686493a9c10cc1228a246ab315cd2f58184ed6fb277471b3ff",
+          "size": 8407
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "b6373a4251e2891113c3c01061b9c23f74c52197e75ea8e26fec536a527de05e",
+          "size": 329
+        }
+      ]
+    },
+    {
+      "id": "pochette-vinyle",
+      "name": "Pochette vinyle",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "La pochette de la barre de lecture devient un petit disque qui tourne pendant la lecture et s'arrête en douceur à la pause.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "ee6b3ed52b59be27dcedbdafcc59ebf8331c0706f2483090fb06aa3dee8f23df",
+          "size": 384
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "3664e980b9394c17bb5ee65584acc86f34d14e7037e068e0fbf536c9ce00474a",
+          "size": 301
+        },
+        {
+          "path": "style.css",
+          "sha256": "836fac3e60d78d25959ea09c780ddd8cdf591dc222bb637a497ca655d25553da",
+          "size": 731
+        }
+      ]
+    },
+    {
+      "id": "sans-explicite",
+      "name": "Sans explicite",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Passe tout seul les titres marqués explicites. Pratique en voiture avec des enfants ou au travail.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "502deded270011cd2127100d4566f6cb32f0a3c3ef615ece6c3e092bbf5cefe6",
+          "size": 932
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "7bd9d87bce14672be61a8f1c9a8f64ac85908526eb61cb7d64d6bf9b71182adb",
+          "size": 249
+        }
+      ]
+    },
+    {
+      "id": "sb-music",
+      "name": "SB'Music en secours",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Quand Spotify bloque l'app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur SB'Music. Demande un compte SB'Music et une app créée sur sb-music.com.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "3f04d23718f324350c6145b849573602cae8ed06c4ce60efd2c2f504a9a30a1a",
+          "size": 13330
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "ec2ea3a304d35b54df217382c55a16c24c84c8a52162e0e27a94fe240ef5ace4",
+          "size": 318
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "name": "Session d'écoute",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Compte les titres et le temps écoutés depuis l'ouverture, avec une page dans les réglages. Exemple de plugin d'interface, sans effet audio.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "e1145cdf1d513c1f0ffda406253a35e031d42023bddf6acd086fc05da47bee2a",
+          "size": 2782
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "148dd56c9bb24eadaef9e16ee5510193ff998514f2bf4c0be8771b8edfd68eb9",
+          "size": 288
+        }
+      ]
+    },
+    {
+      "id": "themes",
+      "name": "Thèmes",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Six ambiances complètes pour l'interface, du papier clair au terminal vert, avec leurs propres couleurs de texte et de fond.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "8b9793a6d15860903fdc5b9777146254b786592aabfc2d3638241ed0d15f2975",
+          "size": 3857
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "80f0460508860625dc9905caa62902c973bb4c9da94443a194e2e8bd09918c03",
+          "size": 260
+        }
+      ]
+    },
+    {
+      "id": "tremolo",
+      "name": "Trémolo",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Le volume ondule au rythme d'un oscillateur, avec un écart stéréo qui fait tourner le son.",
+      "homepage": null,
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "005dba9e36e6bfa790cf8dc70837444f54d2ab6caf47cb2b6fbeb0b22e4b4783",
+          "size": 59452
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "fcafc0b428bab7d35ef8f25cfb15c1c58b5ef26685f3e9735dd40516c6cec099",
+          "size": 232
+        }
+      ]
+    },
+    {
+      "id": "visualiseur",
+      "name": "Visualiseur",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Le son en image : barres, onde ou cercle autour de la pochette, dans un onglet plein écran et dans la barre de lecture. Le son passe sans être modifié.",
+      "homepage": null,
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "effect.wasm",
+          "sha256": "8ee9ca7158422c6271604d09942797a5db0ad31878152da6e419498ef4def76e",
+          "size": 68180
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "9aa00037cea3c66b7db3dee700c61b06d38031f758e6967e35e920ab85fc468b",
+          "size": 8251
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "e2398e14c0de313401cc5d342101744a4b5e1207667e67036a4e94fc009bdf49",
+          "size": 325
+        }
+      ]
+    },
+    {
+      "id": "volume-nuit",
+      "name": "Volume de nuit",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Le soir venu, le volume ne dépasse plus le plafond que tu as choisi. Le matin, tu retrouves ton volume.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "1b078ce55904842df480e7a63d5cea635c2edef36858848522228610c834452d",
+          "size": 2099
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "c4ede9fae81217474b0a8127b92be45db467afd2063d02e4d5249ac9ed3a5580",
+          "size": 251
+        }
+      ]
+    },
+    {
+      "id": "zappes",
+      "name": "Titres zappés",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Retient les titres que tu passes avant la moitié et ajoute un onglet qui les classe : de quoi faire le ménage dans tes playlists.",
+      "homepage": null,
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "plugin.js",
+          "sha256": "e8b95db1a715a0700386d728eac665772a91a04cfa07234269aded114745c1be",
+          "size": 3615
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "95b7b34d826d5efc47ca95b44ad64288162f2beff8bdfd8d2cff4ba545060686",
+          "size": 273
+        }
+      ]
+    }
+  ]
+}

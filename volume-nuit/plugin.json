@@ -1,0 +1,8 @@
+{
+  "id": "volume-nuit",
+  "name": "Volume de nuit",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Le soir venu, le volume ne dépasse plus le plafond que tu as choisi. Le matin, tu retrouves ton volume.",
+  "script": "plugin.js"
+}

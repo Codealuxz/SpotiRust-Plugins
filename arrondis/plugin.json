@@ -1,0 +1,8 @@
+{
+  "id": "arrondis",
+  "name": "Arrondis",
+  "version": "1.0.1",
+  "author": "Codealuxz",
+  "description": "Règle l'arrondi de tous les coins de l'interface d'un seul curseur : carré net, doux, ou tout en bulles.",
+  "script": "plugin.js"
+}

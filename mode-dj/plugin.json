@@ -1,0 +1,9 @@
+{
+  "id": "mode-dj",
+  "name": "Mode DJ",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Mesure en direct le tempo et la tonalité du titre en cours (notation Camelot), les retient, et propose parmi les titres déjà analysés ceux qui s'enchaînent bien.",
+  "effect": "effect.wasm",
+  "script": "plugin.js"
+}
