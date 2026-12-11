@@ -1,0 +1,8 @@
+{
+  "id": "coup-de-de",
+  "name": "Coup de dé",
+  "version": "1.0.1",
+  "author": "Codealuxz",
+  "description": "Un bouton qui lance un titre au hasard parmi tous tes titres likés, même ceux que tu as oubliés.",
+  "script": "plugin.js"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "doublons",
+  "name": "Doublons",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Passe tes playlists au crible : le même titre ajouté deux fois, ou deux versions du même morceau. Un clic retire la copie en trop.",
+  "script": "plugin.js"
+}

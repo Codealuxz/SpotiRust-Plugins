@@ -1,0 +1,8 @@
+{
+  "id": "themes",
+  "name": "Thèmes",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Six ambiances complètes pour l'interface, du papier clair au terminal vert, avec leurs propres couleurs de texte et de fond.",
+  "script": "plugin.js"
+}

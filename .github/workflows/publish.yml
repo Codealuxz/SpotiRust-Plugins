@@ -1,0 +1,34 @@
+name: Publication
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: true
+
+jobs:
+  dist:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - name: Compiler le catalogue
+        run: python3 tools/plugins.py build
+      - name: Publier sur la branche dist
+        run: |
+          cd dist
+          git init -q -b dist
+          git config user.name "SpotiRust Plugins"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Catalogue ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" dist

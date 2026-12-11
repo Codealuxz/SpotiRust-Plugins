@@ -1,0 +1,9 @@
+{
+  "id": "pochette-vinyle",
+  "name": "Pochette vinyle",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "La pochette de la barre de lecture devient un petit disque qui tourne pendant la lecture et s'arrête en douceur à la pause.",
+  "script": "plugin.js",
+  "style": "style.css"
+}

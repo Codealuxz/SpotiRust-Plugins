@@ -1,0 +1,23 @@
+name: Vérification
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [dist]
+
+permissions:
+  contents: read
+
+jobs:
+  plugins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+      - name: Tests du kit
+        run: cargo test --manifest-path sdk/Cargo.toml
+      - name: Vérifier et compiler chaque plugin
+        run: python3 tools/plugins.py build
