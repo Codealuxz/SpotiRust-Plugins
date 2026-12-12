@@ -1,0 +1,9 @@
+{
+  "id": "egaliseur-piece",
+  "name": "Égaliseur de pièce",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Corrige le son de ta pièce et de tes enceintes à l'oreille : SpotiRust joue un son par bande, tu règles jusqu'à ce qu'elles sonnent toutes aussi fort.",
+  "effect": "effect.wasm",
+  "script": "plugin.js"
+}

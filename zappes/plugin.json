@@ -1,0 +1,8 @@
+{
+  "id": "zappes",
+  "name": "Titres zappés",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Retient les titres que tu passes avant la moitié et ajoute un onglet qui les classe : de quoi faire le ménage dans tes playlists.",
+  "script": "plugin.js"
+}

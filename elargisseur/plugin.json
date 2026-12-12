@@ -1,0 +1,8 @@
+{
+  "id": "elargisseur",
+  "name": "Élargisseur",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Écarte la stéréo sans toucher aux basses : la voix reste au centre, les guitares et les nappes s'ouvrent autour de toi.",
+  "effect": "effect.wasm"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "sans-explicite",
+  "name": "Sans explicite",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Passe tout seul les titres marqués explicites. Pratique en voiture avec des enfants ou au travail.",
+  "script": "plugin.js"
+}

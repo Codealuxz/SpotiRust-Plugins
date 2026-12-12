@@ -1,0 +1,8 @@
+{
+  "id": "focus",
+  "name": "Mode focus",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Un bouton (ou Alt+F) range le menu et le panneau latéral : il ne reste que la page et la barre de lecture.",
+  "script": "plugin.js"
+}
