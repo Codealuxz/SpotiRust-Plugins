@@ -16,7 +16,7 @@ Le catalogue des plugins de [SpotiRust](https://github.com/Codealuxz/SpotiRust).
 | [Égaliseur de pièce](plugins/egaliseur-piece) | Effet + Interface | Corrige le son de ta pièce et de tes enceintes à l'oreille : SpotiRust joue un son par bande, tu règles jusqu'à ce qu'elles sonnent toutes aussi fort. |
 | [Élargisseur](plugins/elargisseur) | Effet | Écarte la stéréo sans toucher aux basses : la voix reste au centre, les guitares et les nappes s'ouvrent autour de toi. |
 | [Mode focus](plugins/focus) | Interface | Un bouton (ou Alt+F) range le menu et le panneau latéral : il ne reste que la page et la barre de lecture. |
-| [Fond animé](plugins/fond-anime) | Interface | Derrière la page, au choix : des bulles floues aux couleurs de la pochette, ou la pochette elle-même, floutée, qui tourne lentement et change à chaque titre. |
+| [Fond animé](plugins/fond-anime) | Interface | Derrière la page, au choix : la pochette du titre, nette ou floutée, qui tourne lentement et change à chaque titre, ou des bulles floues à ses couleurs. |
 | [Glyphe](plugins/glyphe) | Effet + Interface | La pochette devient une mosaïque de glyphes tramés qui glissent au rythme du titre : chaque grosse caisse, caisse claire ou note pousse ses lignes. Un onglet sur PC, le plein écran sur téléphone, idéal en paysage. Le son n'est pas modifié. |
 | [Lo-fi](plugins/lofi) | Effet + Interface | Ta musique sur une vieille cassette : bande étroite, pleurage, saturation et souffle. Ajoute un bouton dans la barre de lecture pour l'allumer d'un clic. |
 | [Mode DJ](plugins/mode-dj) | Effet + Interface | Mesure en direct le tempo et la tonalité du titre en cours (notation Camelot), les retient, et propose parmi les titres déjà analysés ceux qui s'enchaînent bien. |
@@ -30,6 +30,7 @@ Le catalogue des plugins de [SpotiRust](https://github.com/Codealuxz/SpotiRust).
 | [Visualiseur](plugins/visualiseur) | Effet + Interface | Le son en image : barres, onde ou cercle autour de la pochette, dans un onglet plein écran et dans la barre de lecture. Le son passe sans être modifié. |
 | [Volume de nuit](plugins/volume-nuit) | Interface | Le soir venu, le volume ne dépasse plus le plafond que tu as choisi. Le matin, tu retrouves ton volume. |
 | [Titres zappés](plugins/zappes) | Interface | Retient les titres que tu passes avant la moitié et ajoute un onglet qui les classe : de quoi faire le ménage dans tes playlists. |
+| [Trackpad haut-parleur](plugins/trackpad-haut-parleur) | Effet + Interface | Joue la musique avec le moteur du trackpad Force Touch, sans haut-parleurs : mélodie, voix et batterie, un peu robotiques. Mac seulement. D'après NoSpeaker, de Cody Collier. |
 
 ## Installer
 

@@ -52,7 +52,8 @@ export function activate(spotirust) {
   }
 
   function bars(context, width, height, color) {
-    const gap = Math.max(2, width / BANDS / 5);
+    const step = width / BANDS;
+    const gap = Math.min(Math.max(2, step / 5), step / 2);
     const barWidth = (width - gap * (BANDS - 1)) / BANDS;
     context.fillStyle = color;
     for (let band = 0; band < BANDS; band += 1) {

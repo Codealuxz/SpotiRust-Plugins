@@ -1,9 +1,9 @@
 {
   "id": "fond-anime",
   "name": "Fond animé",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "author": "Codealuxz",
-  "description": "Derrière la page, au choix : des bulles floues aux couleurs de la pochette, ou la pochette elle-même, floutée, qui tourne lentement et change à chaque titre.",
+  "description": "Derrière la page, au choix : la pochette du titre, nette ou floutée, qui tourne lentement et change à chaque titre, ou des bulles floues à ses couleurs.",
   "script": "plugin.js",
   "icon": "icon.svg",
   "image": "cover.svg"

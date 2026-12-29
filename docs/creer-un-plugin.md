@@ -159,6 +159,18 @@ Les formats acceptés sont `.svg`, `.png`, `.jpg` et `.webp`. Un SVG ne doit con
 
 Les deux sont facultatives. Sans elles, SpotiRust affiche l'initiale du nom.
 
+### PC, mobile ou les deux
+
+Ajoute `platforms` à `plugin.json` pour dire où ton plugin fonctionne :
+
+| Valeur | Dans la Boutique |
+|---|---|
+| `["desktop", "mobile"]` | PC et mobile |
+| `["desktop"]` | PC seulement |
+| `["mobile"]` | Mobile seulement (iPhone et Android) |
+
+Sans ce champ, le plugin est proposé partout. Un plugin qui a besoin du survol, d'un raccourci clavier ou de la fenêtre du bureau est à réserver au PC.
+
 ## 7. Publier dans la Boutique
 
 Vérifie d'abord ton plugin depuis la racine de ton fork :

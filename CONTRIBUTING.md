@@ -31,7 +31,8 @@ Le plus simple est de partir d'un plugin existant du catalogue, ou de `plugin.sh
   "script": "plugin.js",
   "homepage": "https://…",
   "icon": "icon.svg",
-  "image": "cover.svg"
+  "image": "cover.svg",
+  "platforms": ["desktop", "mobile"]
 }
 ```
 
@@ -39,6 +40,7 @@ Le plus simple est de partir d'un plugin existant du catalogue, ou de `plugin.sh
 - `version` au format `1.2.3`. Augmente-la à chaque modification : c'est ce qui propose la mise à jour dans l'app.
 - `effect` vaut toujours `effect.wasm` : il est compilé par la CI, **ne le commite pas**.
 - `icon` (64 Ko au plus) et `image` (512 Ko au plus) : `.svg`, `.png`, `.jpg` ou `.webp`.
+- `platforms` dit où le plugin fonctionne : `["desktop", "mobile"]`, `["desktop"]` ou `["mobile"]`. `mobile` couvre iPhone et Android. Sans ce champ, il est proposé partout.
 - Le compte GitHub affiché dans la Boutique est celui de la pull request qui a ajouté le plugin. Il ne se déclare pas dans la fiche.
 
 Pour un effet, `Cargo.toml` dépend du kit du dépôt :
