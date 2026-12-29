@@ -17,6 +17,7 @@ Le catalogue des plugins de [SpotiRust](https://github.com/Codealuxz/SpotiRust).
 | [Élargisseur](plugins/elargisseur) | Effet | Écarte la stéréo sans toucher aux basses : la voix reste au centre, les guitares et les nappes s'ouvrent autour de toi. |
 | [Mode focus](plugins/focus) | Interface | Un bouton (ou Alt+F) range le menu et le panneau latéral : il ne reste que la page et la barre de lecture. |
 | [Fond animé](plugins/fond-anime) | Interface | Derrière la page, au choix : des bulles floues aux couleurs de la pochette, ou la pochette elle-même, floutée, qui tourne lentement et change à chaque titre. |
+| [Glyphe](plugins/glyphe) | Effet + Interface | Un onglet où la pochette devient une mosaïque de glyphes tramés qui glissent au rythme du titre : chaque grosse caisse, caisse claire ou note pousse ses lignes. Le son passe sans être modifié. |
 | [Lo-fi](plugins/lofi) | Effet + Interface | Ta musique sur une vieille cassette : bande étroite, pleurage, saturation et souffle. Ajoute un bouton dans la barre de lecture pour l'allumer d'un clic. |
 | [Mode DJ](plugins/mode-dj) | Effet + Interface | Mesure en direct le tempo et la tonalité du titre en cours (notation Camelot), les retient, et propose parmi les titres déjà analysés ceux qui s'enchaînent bien. |
 | [Pochette vinyle](plugins/pochette-vinyle) | Interface | La pochette de la barre de lecture devient un petit disque qui tourne pendant la lecture et s'arrête en douceur à la pause. |

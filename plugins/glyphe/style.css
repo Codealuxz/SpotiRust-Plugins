@@ -1,0 +1,6 @@
+[data-slot="main"]:has(.glyphe) { display: flex; padding: 0; overflow: hidden; }
+[data-slot="main"] > .plugin-view[data-plugin="glyphe"] { flex: 1; min-width: 0; min-height: 0; }
+.glyphe { position: absolute; inset: 0; overflow: hidden; background: #000; }
+.glyphe canvas { display: block; width: 100%; height: 100%; }
+.glyphe-caption { position: absolute; left: 20px; bottom: 16px; max-width: calc(100% - 40px); margin: 0; padding: 6px 12px; border-radius: 10px; background: #000; color: #f4f1ea; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; pointer-events: none; }
+.glyphe-caption:empty { display: none; }
