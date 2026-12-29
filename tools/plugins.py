@@ -22,7 +22,9 @@ VERSION_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
 SERVED = {".js", ".mjs", ".css", ".json", ".svg", ".png", ".jpg", ".webp", ".woff2"}
 SOURCES = {".rs", ".toml", ".md", ".lock"}
 REQUIRED = ("id", "name", "version", "author", "description")
-KNOWN = set(REQUIRED) | {"effect", "script", "style", "homepage", "icon", "image"}
+KNOWN = set(REQUIRED) | {"effect", "script", "style", "homepage", "icon", "image", "platforms"}
+# Où le plugin fonctionne, dans l'ordre du catalogue. Sans le champ : partout.
+PLATFORMS = ("desktop", "mobile")
 ART = {".svg", ".png", ".jpg", ".webp"}
 ART_LIMITS = {"icon": 64 * 1024, "image": 512 * 1024}
 REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "Codealuxz/SpotiRust-Plugins")
@@ -71,6 +73,9 @@ def problems_of(folder: Path) -> list[str]:
         name = manifest.get(key)
         if name and not (folder / name).is_file():
             problems.append(f"« {key} » : {name} introuvable")
+    platforms = manifest.get("platforms", list(PLATFORMS))
+    if not isinstance(platforms, list) or not platforms or any(name not in PLATFORMS for name in platforms) or len(platforms) != len(set(platforms)):
+        problems.append("« platforms » : une liste avec \"desktop\", \"mobile\" ou les deux, sans doublon")
     for key, limit in ART_LIMITS.items():
         name = manifest.get(key)
         if name is None:
@@ -166,7 +171,7 @@ def build(folders: list[Path]) -> None:
             if path.is_file()
         ]
         kinds = [kind for kind, key in (("effet", "effect"), ("interface", "script")) if manifest.get(key)]
-        entries.append({**{key: manifest.get(key) for key in ("id", "name", "version", "author", "description", "homepage", "icon", "image")}, "publisher": publisher_of(folder.name), "kinds": kinds, "files": files})
+        entries.append({**{key: manifest.get(key) for key in ("id", "name", "version", "author", "description", "homepage", "icon", "image")}, "platforms": [name for name in PLATFORMS if name in manifest.get("platforms", PLATFORMS)], "publisher": publisher_of(folder.name), "kinds": kinds, "files": files})
         print(f"{folder.name} {manifest['version']} : {len(files)} fichiers")
     index = {"format": 1, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "plugins": entries}
     (DIST / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")

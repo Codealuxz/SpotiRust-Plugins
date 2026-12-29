@@ -23,7 +23,7 @@ Le catalogue des plugins de [SpotiRust](https://github.com/Codealuxz/SpotiRust).
 | [Paroles 3D](plugins/paroles-3d) | Interface | Les paroles tournent au fil du chant sur un rouleau en relief, aux couleurs de la pochette. Trois styles, relief réglable, pictogrammes au fil des mots. Un onglet sur PC, le plein écran sur téléphone, idéal en paysage. |
 | [Pochette vinyle](plugins/pochette-vinyle) | Interface | La pochette de la barre de lecture devient un petit disque qui tourne pendant la lecture et s'arrête en douceur à la pause. |
 | [Sans explicite](plugins/sans-explicite) | Interface | Passe tout seul les titres marqués explicites. Pratique en voiture avec des enfants ou au travail. |
-| [SB'Music en secours](plugins/sb-music) | Interface | Quand Spotify bloque l'app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur SB'Music. Demande un compte SB'Music et une app créée sur sb-music.com. |
+| [Crossfade en secours](plugins/sb-music) | Interface | Quand Spotify bloque l'app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur Crossfade. Demande un compte Crossfade. |
 | [Session d'écoute](plugins/session) | Interface | Compte les titres et le temps écoutés depuis l'ouverture, avec une page dans les réglages. Exemple de plugin d'interface, sans effet audio. |
 | [Thèmes](plugins/themes) | Interface | Six ambiances complètes pour l'interface, du papier clair au terminal vert, avec leurs propres couleurs de texte et de fond. |
 | [Trémolo](plugins/tremolo) | Effet | Le volume ondule au rythme d'un oscillateur, avec un écart stéréo qui fait tourner le son. |

@@ -1,5 +1,5 @@
-// SB'Music en secours : quand Spotify refuse de lancer un titre, le même titre est cherché et lu sur SB'Music.
-const DASHBOARD = 'sb-music.com';
+// Crossfade en secours : quand Spotify refuse de lancer un titre, le même titre est cherché et lu sur Crossfade.
+const DASHBOARD = 'dev.cf-music.fr';
 // Même préfixe que l'ancienne version intégrée : les correspondances déjà trouvées restent valables.
 const MATCH_PREFIX = 'spotirust.sbm.match.';
 // Un titre introuvable est recherché de nouveau au bout d'une semaine : le catalogue grandit.
@@ -62,7 +62,7 @@ export function activate(spotirust) {
   const { ui, player, spotify, log } = spotirust;
   const sbm = spotirust.sbm;
   if (!sbm) {
-    log('pont SB’Music indisponible : mets SpotiRust à jour');
+    log('pont Crossfade indisponible : mets SpotiRust à jour');
     return;
   }
 
@@ -77,7 +77,7 @@ export function activate(spotirust) {
     return reply;
   }
 
-  // Titres vus passer dans les réponses de Spotify : de quoi les chercher sur SB'Music sans redemander à Spotify.
+  // Titres vus passer dans les réponses de Spotify : de quoi les chercher sur Crossfade sans redemander à Spotify.
   const known = new Map();
   function walk(value, depth) {
     if (!value || typeof value !== 'object' || depth > WALK_DEPTH) return;
@@ -132,7 +132,7 @@ export function activate(spotirust) {
     if (backup.active) log(`flux illisible (${audio.error?.code ?? '?'})`);
   });
 
-  // Lance la liste à partir de `index` ; les titres absents de SB'Music sont sautés. Faux si rien n'a pu être lu.
+  // Lance la liste à partir de `index` ; les titres absents de Crossfade sont sautés. Faux si rien n'a pu être lu.
   async function playFrom(index, positionMs = 0, step = 1) {
     const turn = ++backup.turn;
     const state = await sbmState();
@@ -162,7 +162,7 @@ export function activate(spotirust) {
       }
       if (!backup.warned) {
         backup.warned = true;
-        ui.toast('Spotify ne répond pas : lecture via SB’Music');
+        ui.toast('Spotify ne répond pas : lecture via Crossfade');
       }
       return true;
     }
@@ -221,7 +221,7 @@ export function activate(spotirust) {
   };
 
   ui.addSettingsPage({
-    title: 'SB’Music',
+    title: 'Crossfade',
     render(page) {
       const status = ui.el('p', { class: 'settings-hint', text: 'Chargement…' });
       const body = ui.el('div', { class: 'sbm-body' });
@@ -231,23 +231,28 @@ export function activate(spotirust) {
       async function render(fresh = true) {
         const state = await sbmState(fresh).catch(() => null);
         if (!state) {
-          status.textContent = 'État de SB’Music illisible.';
+          status.textContent = 'État de Crossfade illisible.';
           return;
         }
-        if (!state.clientId || !state.hasSecret) {
-          status.textContent = `Crée une app sur ${DASHBOARD} (ou reprends celle de l’iPhone), ajoute l’adresse de retour ci-dessous, puis colle son Client ID et son secret.`;
+        // Sans app fournie par SpotiRust (anciennes versions), il faut encore relier la sienne.
+        if (!state.clientId && !state.bundledApp) {
+          status.textContent = `Mets SpotiRust à jour pour te connecter directement, ou relie ta propre app : crée-la sur ${DASHBOARD}, ajoute l’adresse de retour ci-dessous, puis colle son Client ID.`;
           body.replaceChildren(
             button(state.redirectUri, 'copy', () => ui.copy(state.redirectUri).then(() => ui.toast('Adresse de retour copiée'))),
-            button('Renseigner l’app SB’Music', 'link', () => askApp(state)),
+            button('Renseigner l’app Crossfade', 'link', () => askApp(state)),
           );
           return;
         }
         if (!state.connected) {
-          status.textContent = 'App renseignée. Connecte ton compte SB’Music : la page s’ouvre dans ton navigateur.';
-          body.replaceChildren(button('Se connecter à SB’Music', 'link', connect), button('Changer d’app', 'edit', () => askApp(state)));
+          status.textContent = 'Connecte ton compte Crossfade : la page s’ouvre dans ton navigateur.';
+          body.replaceChildren(...[
+            button('Se connecter à Crossfade', 'link', connect),
+            button(state.clientId ? 'Changer d’app' : 'Utiliser ma propre app', 'edit', () => askApp(state)),
+            state.clientId && state.bundledApp ? button('Revenir à l’app de SpotiRust', 'reset', useBundledApp) : null,
+          ].filter(Boolean));
           return;
         }
-        status.textContent = 'Connecté. Quand Spotify bloque l’app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur SB’Music.';
+        status.textContent = 'Connecté. Quand Spotify bloque l’app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur Crossfade.';
         const toggle = ui.el('button', { class: 'fx-switch', attrs: { type: 'button', role: 'switch', 'aria-checked': String(state.backup) } }, [
           ui.el('span', { class: 'fx-switch-track' }, [ui.el('span', { class: 'fx-switch-thumb' })]),
           ui.el('span', { class: 'fx-switch-label', text: 'Prendre le relais quand Spotify ne répond plus' }),
@@ -260,21 +265,27 @@ export function activate(spotirust) {
         body.replaceChildren(
           toggle,
           button('Copier vers le téléphone', 'copy', copyToPhone),
-          button('Déconnecter SB’Music', 'logout', async () => {
+          button('Déconnecter Crossfade', 'logout', async () => {
             await change('sbm_logout');
             render(false);
           }, 'is-danger'),
         );
       }
 
+      async function useBundledApp() {
+        const reply = await change('sbm_set_app', { client_id: '', secret: null });
+        if (reply?.error) ui.toast(reply.error);
+        render(false);
+      }
+
       async function askApp(state) {
         const values = await ui.dialog({
-          title: 'App SB’Music',
-          message: `Dans le tableau de bord de ${DASHBOARD}, l’adresse de retour ${state.redirectUri} doit être ajoutée à l’app. Le secret reste dans le coffre à mots de passe de cet appareil.`,
+          title: 'App Crossfade',
+          message: `Dans le tableau de bord de ${DASHBOARD}, l’adresse de retour ${state.redirectUri} doit être ajoutée à l’app. Une app publique n’a pas de secret ; s’il y en a un, il reste dans le coffre à mots de passe de cet appareil.`,
           confirmLabel: 'Enregistrer',
           fields: [
             { name: 'clientId', label: 'Client ID', value: state.clientId ?? '', maxLength: CLIENT_ID_LENGTH, required: true },
-            { name: 'secret', label: state.hasSecret ? 'Client secret (vide : garder l’actuel)' : 'Client secret', value: '', maxLength: 200, required: !state.hasSecret, secret: true },
+            { name: 'secret', label: state.hasSecret ? 'Client secret (vide : garder l’actuel)' : 'Client secret, si ton app en a un', value: '', maxLength: 200, secret: true },
           ],
         });
         if (!values) return;
@@ -297,15 +308,15 @@ export function activate(spotirust) {
           if (state?.connected || Date.now() - startedAt > POLL_LIMIT_MS || !status.isConnected) {
             clearInterval(polling);
             if (status.isConnected) render(false);
-            if (state?.connected) ui.toast('SB’Music connecté');
+            if (state?.connected) ui.toast('Crossfade connecté');
           }
         }, POLL_MS);
       }
 
       async function copyToPhone() {
         const confirmed = await ui.dialog({
-          title: 'Copier SB’Music vers le téléphone ?',
-          message: 'Le texte copié donne accès à ton compte SB’Music et contient le secret de l’app : ne le colle que dans SpotiRust sur ton téléphone, à la connexion.',
+          title: 'Copier Crossfade vers le téléphone ?',
+          message: 'Le texte copié donne accès à ton compte Crossfade : ne le colle que dans SpotiRust sur ton téléphone, à la connexion.',
           confirmLabel: 'Copier',
         });
         if (!confirmed) return;
@@ -315,7 +326,7 @@ export function activate(spotirust) {
           return;
         }
         await ui.copy(JSON.stringify(reply));
-        ui.toast('SB’Music copié : colle-le dans SpotiRust sur ton téléphone');
+        ui.toast('Crossfade copié : colle-le dans SpotiRust sur ton téléphone');
       }
 
       page.append(status, body);
