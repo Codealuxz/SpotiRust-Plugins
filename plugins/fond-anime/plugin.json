@@ -4,5 +4,7 @@
   "version": "1.2.0",
   "author": "Codealuxz",
   "description": "Derrière la page, au choix : des bulles floues aux couleurs de la pochette, ou la pochette elle-même, floutée, qui tourne lentement et change à chaque titre.",
-  "script": "plugin.js"
+  "script": "plugin.js",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }

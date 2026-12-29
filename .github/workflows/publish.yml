@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: read
 
 concurrency:
   group: publication
@@ -23,6 +24,8 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - name: Compiler le catalogue
         run: python3 tools/plugins.py build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
       - name: Publier sur la branche dist
         run: |
           cd dist

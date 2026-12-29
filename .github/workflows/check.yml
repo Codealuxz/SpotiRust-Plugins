@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   plugins:
@@ -21,3 +22,5 @@ jobs:
         run: cargo test --manifest-path sdk/Cargo.toml
       - name: Vérifier et compiler chaque plugin
         run: python3 tools/plugins.py build
+        env:
+          GITHUB_TOKEN: ${{ github.token }}

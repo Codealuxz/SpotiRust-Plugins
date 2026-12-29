@@ -36,12 +36,16 @@ Dans SpotiRust : **Paramètres › Plugins › Boutique**, puis **Installer**. L
 
 ## Ajouter ton plugin
 
+Le guide pas à pas, de zéro à la Boutique : **[Créer et publier ton plugin](docs/creer-un-plugin.md)**. En bref :
+
 1. Fork ce dépôt.
 2. Crée `plugins/<ton-id>/` avec ton `plugin.json` et tes sources (voir [CONTRIBUTING.md](CONTRIBUTING.md)).
 3. Ouvre une pull request. La CI vérifie la fiche, compile l'effet et refuse ce qui n'est pas conforme.
 4. Une fois fusionnée, la CI publie le catalogue : ton plugin est dans la Boutique de tout le monde quelques minutes plus tard.
 
-Le guide complet pour écrire un plugin est dans [la documentation de SpotiRust](https://github.com/Codealuxz/SpotiRust/tree/main/docs/plugins).
+La Boutique affiche le compte GitHub qui a ouvert la pull request, avec un lien vers son profil.
+
+Toutes les fonctions disponibles sont dans [la documentation de SpotiRust](https://github.com/Codealuxz/SpotiRust/tree/main/docs/plugins).
 
 ## Comment c'est publié
 

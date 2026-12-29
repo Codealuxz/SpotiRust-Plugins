@@ -4,5 +4,7 @@
   "version": "1.0.0",
   "author": "SpotiRust",
   "description": "Compte les titres et le temps écoutés depuis l'ouverture, avec une page dans les réglages. Exemple de plugin d'interface, sans effet audio.",
-  "script": "plugin.js"
+  "script": "plugin.js",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }

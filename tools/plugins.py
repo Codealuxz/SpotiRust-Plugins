@@ -1,11 +1,15 @@
 """Vérifie, compile et empaquette les plugins du dépôt. Sans dépendance : Python 3.9+ et Rust."""
 
+from __future__ import annotations
+
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
 import sys
+import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -18,7 +22,11 @@ VERSION_PATTERN = re.compile(r"^\d+\.\d+\.\d+$")
 SERVED = {".js", ".mjs", ".css", ".json", ".svg", ".png", ".jpg", ".webp", ".woff2"}
 SOURCES = {".rs", ".toml", ".md", ".lock"}
 REQUIRED = ("id", "name", "version", "author", "description")
-KNOWN = set(REQUIRED) | {"effect", "script", "style", "homepage"}
+KNOWN = set(REQUIRED) | {"effect", "script", "style", "homepage", "icon", "image"}
+ART = {".svg", ".png", ".jpg", ".webp"}
+ART_LIMITS = {"icon": 64 * 1024, "image": 512 * 1024}
+REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "Codealuxz/SpotiRust-Plugins")
+SVG_FORBIDDEN = re.compile(r"""<script|<foreignObject|\son\w+\s*=|(?:href|src)\s*=\s*['"](?!#)|url\(\s*['"]?(?!#)|@import""", re.I)
 FILE_LIMIT = 2 * 1024 * 1024
 DESCRIPTION_LIMIT = 280
 REMOTE_IMPORT = re.compile(r"""(?:import|from)\s*\(?\s*['"](?:https?:)?//""")
@@ -63,6 +71,17 @@ def problems_of(folder: Path) -> list[str]:
         name = manifest.get(key)
         if name and not (folder / name).is_file():
             problems.append(f"« {key} » : {name} introuvable")
+    for key, limit in ART_LIMITS.items():
+        name = manifest.get(key)
+        if name is None:
+            continue
+        path = folder / str(name)
+        if not isinstance(name, str) or path.suffix.lower() not in ART or not path.is_file() or folder.resolve() not in path.resolve().parents:
+            problems.append(f"« {key} » : une image .svg, .png, .jpg ou .webp du dossier")
+        elif path.stat().st_size > limit:
+            problems.append(f"« {key} » : {limit // 1024} Ko au plus")
+        elif path.suffix.lower() == ".svg" and SVG_FORBIDDEN.search(path.read_text(encoding="utf-8", errors="ignore")):
+            problems.append(f"« {key} » : le SVG ne doit contenir ni script, ni lien vers l'extérieur")
     for path in folder.rglob("*"):
         if path.is_dir() or "target" in path.relative_to(folder).parts:
             continue
@@ -94,6 +113,37 @@ def sha256(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def github(path: str):
+    request = urllib.request.Request(f"https://api.github.com/repos/{REPOSITORY}/{path}", headers={"Accept": "application/vnd.github+json"})
+    if token := os.environ.get("GITHUB_TOKEN"):
+        request.add_header("Authorization", f"Bearer {token}")
+    with urllib.request.urlopen(request, timeout=20) as response:
+        return json.load(response)
+
+
+def publisher_of(plugin: str) -> str | None:
+    """Compte GitHub qui a apporté le plugin : l'auteur de la pull request, sinon celui du premier commit.
+
+    Lu chez GitHub et jamais dans plugin.json, où n'importe qui pourrait écrire le nom d'un autre.
+    """
+    try:
+        first, page = None, 1
+        while commits := github(f"commits?path=plugins/{plugin}&per_page=100&page={page}"):
+            first, page = commits[-1], page + 1
+            if len(commits) < 100:
+                break
+        if not first:
+            return None
+        merged = [pull for pull in github(f"commits/{first['sha']}/pulls") if pull.get("merged_at")]
+        return ((merged[0]["user"] if merged else first.get("author")) or {}).get("login")
+    except OSError as error:
+        # En ligne, mieux vaut une publication à relancer qu'un catalogue sans ses auteurs.
+        if os.environ.get("CI"):
+            raise
+        print(f"{plugin} : compte GitHub non lu ({error})")
+        return None
+
+
 def build(folders: list[Path]) -> None:
     shutil.rmtree(DIST, ignore_errors=True)
     entries = []
@@ -116,7 +166,7 @@ def build(folders: list[Path]) -> None:
             if path.is_file()
         ]
         kinds = [kind for kind, key in (("effet", "effect"), ("interface", "script")) if manifest.get(key)]
-        entries.append({**{key: manifest.get(key) for key in ("id", "name", "version", "author", "description", "homepage")}, "kinds": kinds, "files": files})
+        entries.append({**{key: manifest.get(key) for key in ("id", "name", "version", "author", "description", "homepage", "icon", "image")}, "publisher": publisher_of(folder.name), "kinds": kinds, "files": files})
         print(f"{folder.name} {manifest['version']} : {len(files)} fichiers")
     index = {"format": 1, "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "plugins": entries}
     (DIST / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=2), encoding="utf-8")

@@ -4,5 +4,7 @@
   "version": "1.0.0",
   "author": "Codealuxz",
   "description": "Un écho qui rebondit de gauche à droite, calé en millisecondes, avec un retour assombri à chaque passage.",
-  "effect": "effect.wasm"
+  "effect": "effect.wasm",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }

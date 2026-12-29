@@ -4,5 +4,7 @@
   "version": "1.0.0",
   "author": "Codealuxz",
   "description": "Quand Spotify bloque l'app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur SB'Music. Demande un compte SB'Music et une app créée sur sb-music.com.",
-  "script": "plugin.js"
+  "script": "plugin.js",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }

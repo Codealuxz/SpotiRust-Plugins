@@ -4,5 +4,7 @@
   "version": "1.0.1",
   "author": "Codealuxz",
   "description": "Un bouton qui lance un titre au hasard parmi tous tes titres likés, même ceux que tu as oubliés.",
-  "script": "plugin.js"
+  "script": "plugin.js",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }

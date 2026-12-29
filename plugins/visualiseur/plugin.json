@@ -5,5 +5,7 @@
   "author": "Codealuxz",
   "description": "Le son en image : barres, onde ou cercle autour de la pochette, dans un onglet plein écran et dans la barre de lecture. Le son passe sans être modifié.",
   "effect": "effect.wasm",
-  "script": "plugin.js"
+  "script": "plugin.js",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }

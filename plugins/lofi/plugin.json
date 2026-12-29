@@ -6,5 +6,7 @@
   "description": "Ta musique sur une vieille cassette : bande étroite, pleurage, saturation et souffle. Ajoute un bouton dans la barre de lecture pour l'allumer d'un clic.",
   "effect": "effect.wasm",
   "script": "plugin.js",
-  "style": "style.css"
+  "style": "style.css",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }

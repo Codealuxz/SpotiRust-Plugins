@@ -4,5 +4,7 @@
   "version": "1.0.0",
   "author": "Codealuxz",
   "description": "Rapproche les passages doux et les passages forts : tout s'entend au même niveau, idéal la nuit ou dans le bruit.",
-  "effect": "effect.wasm"
+  "effect": "effect.wasm",
+  "icon": "icon.svg",
+  "image": "cover.svg"
 }
