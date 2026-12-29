@@ -1,0 +1,64 @@
+[data-slot="main"]:has(.p3d) { display: flex; padding: 0; overflow: hidden; }
+[data-slot="main"] > .plugin-view[data-plugin="paroles-3d"] { flex: 1; min-width: 0; min-height: 0; }
+.p3d { --teinte: 0; --vif: 0%; position: absolute; inset: 0; overflow: hidden; background: #050505; color: #fff; }
+.p3d [hidden] { display: none; }
+.p3d-scene { position: absolute; inset: 0; perspective: 520px; overflow: hidden; }
+.p3d-mot { position: absolute; left: 50%; top: 50%; width: max-content; color: hsl(var(--teinte) var(--vif) 64%); font-weight: 600; line-height: .96; letter-spacing: -.05em; white-space: nowrap; will-change: transform; user-select: none; -webkit-user-select: none; }
+.p3d-encre { position: relative; display: inline-block; vertical-align: middle; padding: .04em .14em .1em; overflow: hidden; }
+.p3d-jauge { position: absolute; inset: 0; background: hsl(var(--teinte) var(--vif) 36%); transform: scaleX(0); transform-origin: 0 50%; opacity: 0; }
+.p3d-texte { position: relative; }
+.p3d-partie { transition: opacity 160ms ease-out; }
+.p3d-mot.is-chante { color: #fff; }
+.p3d-mot.is-chante .p3d-encre { background: hsl(var(--teinte) var(--vif) 20%); }
+.p3d-mot.is-chante .p3d-jauge { opacity: 1; }
+.p3d-mot.is-chante .p3d-partie.is-a-venir { opacity: .62; }
+.p3d-mot.is-avenir { color: hsl(var(--teinte) calc(var(--vif) * .5) 84%); }
+.p3d-symbole { display: inline-block; margin-left: .3em; font-size: .46em; vertical-align: middle; }
+.p3d-symbole:empty { display: none; }
+.p3d-symbole svg { display: block; width: 1em; height: 1em; }
+.p3d-vide { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; padding: 72px 24px; text-align: center; animation: p3d-entre 400ms cubic-bezier(.22, 1, .36, 1) both; }
+.p3d-pochette { width: min(48%, 260px); min-height: 0; aspect-ratio: 1; margin-bottom: 12px; border-radius: 14px; object-fit: cover; }
+.p3d-titre { max-width: 100%; margin: 0; font-size: clamp(18px, 2.4vw, 30px); line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.p3d-artistes, .p3d-note { max-width: 100%; margin: 0; color: #a6a6a6; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.p3d-note { font-size: 13px; }
+.p3d-reglages { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.p3d > .p3d-reglages { position: absolute; z-index: 200; top: 16px; right: 16px; left: 16px; justify-content: flex-end; pointer-events: none; }
+.p3d-choix { min-height: 34px; padding: 0 13px; border: 0; border-radius: 17px; background: #1b1b1b; color: #bdbdbd; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; pointer-events: auto; transition: background-color 180ms ease-out, color 180ms ease-out, transform 180ms cubic-bezier(.22, 1, .36, 1); }
+.p3d-choix:hover { background: #2a2a2a; color: #fff; }
+.p3d-choix:active { transform: scale(.97); }
+.p3d-choix[aria-pressed="true"] { background: #fff; color: #000; }
+@keyframes p3d-entre { from { opacity: 0; transform: translateY(10px); } }
+/* Téléphone couché : la pochette passe à gauche du titre. */
+@media (orientation: landscape) and (max-height: 600px) {
+  .scene .p3d-vide { display: grid; grid-template: 1fr auto auto auto 1fr / auto minmax(0, max-content); align-items: center; justify-content: center; column-gap: 28px; padding: 60px 72px 80px; text-align: left; }
+  .scene .p3d-vide[hidden] { display: none; }
+  .scene .p3d-pochette { grid-area: 1 / 1 / -1 / 2; width: auto; height: min(46vh, 200px); margin: 0; }
+  .scene .p3d-titre { grid-area: 2 / 2; }
+  .scene .p3d-artistes { grid-area: 3 / 2; }
+  .scene .p3d-note { grid-area: 4 / 2; }
+}
+@media (pointer: coarse) { .p3d-choix { min-height: 44px; border-radius: 22px; } }
+@media (prefers-reduced-motion: reduce) { .p3d-vide { animation: none; } .p3d-choix { transition: none; } }
+
+/* Téléphone : scène plein écran et bouton du mode paysage (partagés avec les autres plugins à scène). */
+.scene { position: absolute; inset: 0; z-index: 3; overflow: hidden; background: #000; color: #fff; touch-action: manipulation; animation: scene-entre 320ms cubic-bezier(.22, 1, .36, 1) both; }
+.scene-image { position: absolute; inset: 0; }
+.scene-haut, .scene-bas { position: absolute; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; transition: opacity 220ms ease-out, transform 320ms cubic-bezier(.22, 1, .36, 1); }
+.scene-haut { top: 0; padding: max(env(safe-area-inset-top), 10px) max(env(safe-area-inset-right), 14px) 0 max(env(safe-area-inset-left), 14px); }
+.scene-bas { bottom: 0; flex-wrap: wrap; justify-content: center; padding: 0 max(env(safe-area-inset-right), 14px) max(env(safe-area-inset-bottom), 14px) max(env(safe-area-inset-left), 14px); }
+.scene-haut > *, .scene-bas > * { pointer-events: auto; }
+.scene-titre { min-width: 0; padding: 8px 14px; border-radius: 12px; background: #111; font-size: 14px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.scene-titre:empty { visibility: hidden; }
+.scene-commandes { display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 999px; background: #111; }
+.scene-bouton { display: grid; flex: none; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: #111; color: #fff; transition: transform 180ms cubic-bezier(.22, 1, .36, 1); }
+.scene-bouton:active { transform: scale(.92); }
+.scene-lecture { background: #fff; color: #000; }
+.scene.is-nue .scene-haut, .scene.is-nue .scene-bas { opacity: 0; visibility: hidden; transition: opacity 220ms ease-out, transform 320ms cubic-bezier(.22, 1, .36, 1), visibility 0s 220ms; }
+.scene.is-nue .scene-haut { transform: translateY(-12px); }
+.scene.is-nue .scene-bas { transform: translateY(12px); }
+.scene-choix { display: none; }
+.np-stage .scene-choix { position: absolute; z-index: 2; top: max(env(safe-area-inset-top), 8px); right: max(env(safe-area-inset-right), 8px); display: flex; gap: 8px; }
+.np-stage:not(.np-has-lyrics) .scene-choix { right: calc(max(env(safe-area-inset-right), 8px) + 52px); }
+.np-stage .plugin-button:is([data-plugin="glyphe"], [data-plugin="paroles-3d"]) { display: none; }
+@keyframes scene-entre { from { opacity: 0; transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .scene { animation: none; } .scene-haut, .scene-bas, .scene-bouton { transition: none; } }

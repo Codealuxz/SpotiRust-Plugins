@@ -1,0 +1,11 @@
+{
+  "id": "paroles-3d",
+  "name": "Paroles 3D",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Les paroles tournent au fil du chant sur un rouleau en relief, aux couleurs de la pochette. Trois styles, relief réglable, pictogrammes au fil des mots. Un onglet sur PC, le plein écran sur téléphone, idéal en paysage.",
+  "script": "plugin.js",
+  "style": "style.css",
+  "icon": "icon.svg",
+  "image": "cover.svg"
+}

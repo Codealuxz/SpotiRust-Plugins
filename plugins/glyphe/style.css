@@ -1,6 +1,32 @@
+/* L'effet ne fait qu'écouter : aucun réglage à montrer dans la page Effets. */
+.fx-widgets > [data-widget="plugin:glyphe"] { display: none; }
+
 [data-slot="main"]:has(.glyphe) { display: flex; padding: 0; overflow: hidden; }
 [data-slot="main"] > .plugin-view[data-plugin="glyphe"] { flex: 1; min-width: 0; min-height: 0; }
 .glyphe { position: absolute; inset: 0; overflow: hidden; background: #000; }
 .glyphe canvas { display: block; width: 100%; height: 100%; }
 .glyphe-caption { position: absolute; left: 20px; bottom: 16px; max-width: calc(100% - 40px); margin: 0; padding: 6px 12px; border-radius: 10px; background: #000; color: #f4f1ea; font-size: 13px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; pointer-events: none; }
 .glyphe-caption:empty { display: none; }
+
+/* Téléphone : scène plein écran et bouton du mode paysage (partagés avec les autres plugins à scène). */
+.scene { position: absolute; inset: 0; z-index: 3; overflow: hidden; background: #000; color: #fff; touch-action: manipulation; animation: scene-entre 320ms cubic-bezier(.22, 1, .36, 1) both; }
+.scene-image { position: absolute; inset: 0; }
+.scene-haut, .scene-bas { position: absolute; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; pointer-events: none; transition: opacity 220ms ease-out, transform 320ms cubic-bezier(.22, 1, .36, 1); }
+.scene-haut { top: 0; padding: max(env(safe-area-inset-top), 10px) max(env(safe-area-inset-right), 14px) 0 max(env(safe-area-inset-left), 14px); }
+.scene-bas { bottom: 0; flex-wrap: wrap; justify-content: center; padding: 0 max(env(safe-area-inset-right), 14px) max(env(safe-area-inset-bottom), 14px) max(env(safe-area-inset-left), 14px); }
+.scene-haut > *, .scene-bas > * { pointer-events: auto; }
+.scene-titre { min-width: 0; padding: 8px 14px; border-radius: 12px; background: #111; font-size: 14px; font-weight: 650; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.scene-titre:empty { visibility: hidden; }
+.scene-commandes { display: flex; align-items: center; gap: 4px; padding: 4px; border-radius: 999px; background: #111; }
+.scene-bouton { display: grid; flex: none; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: #111; color: #fff; transition: transform 180ms cubic-bezier(.22, 1, .36, 1); }
+.scene-bouton:active { transform: scale(.92); }
+.scene-lecture { background: #fff; color: #000; }
+.scene.is-nue .scene-haut, .scene.is-nue .scene-bas { opacity: 0; visibility: hidden; transition: opacity 220ms ease-out, transform 320ms cubic-bezier(.22, 1, .36, 1), visibility 0s 220ms; }
+.scene.is-nue .scene-haut { transform: translateY(-12px); }
+.scene.is-nue .scene-bas { transform: translateY(12px); }
+.scene-choix { display: none; }
+.np-stage .scene-choix { position: absolute; z-index: 2; top: max(env(safe-area-inset-top), 8px); right: max(env(safe-area-inset-right), 8px); display: flex; gap: 8px; }
+.np-stage:not(.np-has-lyrics) .scene-choix { right: calc(max(env(safe-area-inset-right), 8px) + 52px); }
+.np-stage .plugin-button:is([data-plugin="glyphe"], [data-plugin="paroles-3d"]) { display: none; }
+@keyframes scene-entre { from { opacity: 0; transform: scale(1.03); } }
+@media (prefers-reduced-motion: reduce) { .scene { animation: none; } .scene-haut, .scene-bas, .scene-bouton { transition: none; } }

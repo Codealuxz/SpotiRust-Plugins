@@ -1,4 +1,4 @@
-// L'effet mesure le son, moteur.js dessine la mosaïque. Ni lecture des mesures ni dessin tant que l'onglet est fermé.
+// L'effet mesure le son, moteur.js dessine la mosaïque. Ni lecture des mesures ni dessin tant que Glyphe est fermé.
 const ICON = '<svg viewBox="0 0 24 24"><circle cx="6.5" cy="6.5" r="4"/><rect x="13.5" y="2.5" width="8" height="8" rx="1"/><path d="M2.5 13.5h4a4 4 0 0 1 0 8h-4Z"/><circle cx="15.5" cy="15.5" r="2"/><circle cx="19.5" cy="15.5" r="2"/><circle cx="15.5" cy="19.5" r="2"/><circle cx="19.5" cy="19.5" r="2"/></svg>';
 const FRESH_MS = 500;
 const SILENT_HINT_MS = 4000;
@@ -7,9 +7,12 @@ const RESIZE_SETTLE_MS = 140;
 
 // Même révision que ce script : sans elle, une mise à jour garderait l'ancien moteur jusqu'au redémarrage de l'app.
 const loadEngine = () => import(`./moteur.js${new URL(import.meta.url).search}`);
+const loadScene = () => import(`./scene.js${new URL(import.meta.url).search}`);
 
-export function activate(spotirust) {
+export async function activate(spotirust) {
   const { effect, player, ui } = spotirust;
+  const { createScene, onPhone } = await loadScene();
+  const phone = onPhone(ui);
 
   function run({ Analysis, Visualizer, BAND_COUNT }, canvas, caption) {
     const analysis = new Analysis();
@@ -20,7 +23,7 @@ export function activate(spotirust) {
     let heardAt = performance.now();
 
     const describe = (silent) => {
-      const text = !uri ? 'Lance un titre pour réveiller les glyphes.' : silent ? 'Aucun son reçu : la lecture doit passer par SpotiRust sur cet appareil.' : name;
+      const text = !uri ? 'Lance un titre pour réveiller les glyphes.' : silent ? 'Aucun son reçu : la lecture doit passer par SpotiRust sur cet appareil.' : phone ? '' : name;
       if (caption.textContent !== text) caption.textContent = text;
     };
 
@@ -75,6 +78,35 @@ export function activate(spotirust) {
   let close = null;
   spotirust.onDispose(() => close?.());
 
+  function mount(view) {
+    const canvas = ui.el('canvas', { attrs: { role: 'img', 'aria-label': 'Mosaïque de glyphes animée par la musique' } });
+    const caption = ui.el('p', { class: 'glyphe-caption' });
+    view.append(ui.el('div', { class: 'glyphe' }, [canvas, caption]));
+
+    let left = false;
+    let stop = null;
+    loadEngine()
+      .then((engine) => {
+        if (!left) stop = run(engine, canvas, caption);
+      })
+      .catch((error) => {
+        spotirust.log('moteur indisponible :', error?.message ?? String(error));
+        caption.textContent = 'Glyphe n’a pas pu démarrer sur cet appareil.';
+      });
+
+    close = () => {
+      left = true;
+      stop?.();
+      stop = null;
+    };
+    return close;
+  }
+
+  if (phone) {
+    createScene(spotirust, { title: 'Glyphe', svg: ICON, mount });
+    return;
+  }
+
   // L'écoute suit l'onglet : son interrupteur n'a pas à s'afficher.
   ui.addSettingsPage({
     title: 'Glyphe',
@@ -83,32 +115,5 @@ export function activate(spotirust) {
       page.append(ui.el('p', { class: 'settings-hint', text: 'Ouvre l’onglet Glyphe dans le menu de gauche. Le son n’est analysé que pendant qu’il est ouvert.' }));
     },
   });
-
-  ui.addTab({
-    title: 'Glyphe',
-    svg: ICON,
-    render(view) {
-      const canvas = ui.el('canvas', { attrs: { role: 'img', 'aria-label': 'Mosaïque de glyphes animée par la musique' } });
-      const caption = ui.el('p', { class: 'glyphe-caption' });
-      view.append(ui.el('section', { class: 'glyphe' }, [canvas, caption]));
-
-      let left = false;
-      let stop = null;
-      loadEngine()
-        .then((engine) => {
-          if (!left) stop = run(engine, canvas, caption);
-        })
-        .catch((error) => {
-          spotirust.log('moteur indisponible :', error?.message ?? String(error));
-          caption.textContent = 'Glyphe n’a pas pu démarrer sur cet appareil.';
-        });
-
-      close = () => {
-        left = true;
-        stop?.();
-        stop = null;
-      };
-      return close;
-    },
-  });
+  ui.addTab({ title: 'Glyphe', svg: ICON, render: mount });
 }
