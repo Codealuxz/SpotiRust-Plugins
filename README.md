@@ -13,6 +13,7 @@ Le catalogue des plugins de [SpotiRust](https://github.com/Codealuxz/SpotiRust).
 | [Coup de dé](plugins/coup-de-de) | Interface | Un bouton qui lance un titre au hasard parmi tous tes titres likés, même ceux que tu as oubliés. |
 | [Doublons](plugins/doublons) | Interface | Passe tes playlists au crible : le même titre ajouté deux fois, ou deux versions du même morceau. Un clic retire la copie en trop. |
 | [Écho ping-pong](plugins/echo-ping-pong) | Effet | Un écho qui rebondit de gauche à droite, calé en millisecondes, avec un retour assombri à chaque passage. |
+| [Écran de veille](plugins/ecran-veille) | Interface | Treize scènes calculées en direct : trou noir, galaxie, arbre de lumière, Saturne, mer de nuit… En plein écran, d'un bouton ou tout seul après un moment. Les flèches changent la scène et les couleurs, le moindre autre geste ramène à l'app. |
 | [Égaliseur de pièce](plugins/egaliseur-piece) | Effet + Interface | Corrige le son de ta pièce et de tes enceintes à l'oreille : SpotiRust joue un son par bande, tu règles jusqu'à ce qu'elles sonnent toutes aussi fort. |
 | [Élargisseur](plugins/elargisseur) | Effet | Écarte la stéréo sans toucher aux basses : la voix reste au centre, les guitares et les nappes s'ouvrent autour de toi. |
 | [Mode focus](plugins/focus) | Interface | Un bouton (ou Alt+F) range le menu et le panneau latéral : il ne reste que la page et la barre de lecture. |
