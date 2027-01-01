@@ -1,0 +1,11 @@
+{
+  "id": "sb-music",
+  "name": "Crossfade en secours",
+  "version": "1.1.0",
+  "author": "Codealuxz",
+  "description": "Quand Spotify bloque l'app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur Crossfade. Demande un compte Crossfade.",
+  "platforms": ["desktop"],
+  "script": "plugin.js",
+  "icon": "icon.svg",
+  "image": "cover.svg"
+}

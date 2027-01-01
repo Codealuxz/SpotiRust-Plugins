@@ -1,0 +1,13 @@
+{
+  "id": "trackpad-haut-parleur",
+  "name": "Trackpad haut-parleur",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Joue la musique avec le moteur du trackpad Force Touch, sans haut-parleurs : mélodie, voix et batterie, un peu robotiques. Mac seulement. D'après NoSpeaker, de Cody Collier.",
+  "homepage": "https://github.com/os6/nospeaker",
+  "platforms": ["desktop"],
+  "effect": "effect.wasm",
+  "script": "plugin.js",
+  "icon": "icon.svg",
+  "image": "cover.svg"
+}

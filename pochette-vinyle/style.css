@@ -1,0 +1,21 @@
+.vinyle [data-slot="player-now"] .now-cover {
+  position: relative;
+  border-radius: 50% !important;
+  overflow: hidden;
+  animation: vinyle-tourne 5s linear infinite;
+  animation-play-state: paused;
+  box-shadow: 0 0 0 3px #111, 0 0 0 4px rgba(255, 255, 255, 0.08);
+}
+.vinyle [data-slot="player-now"] .now-cover::after {
+  content: "";
+  position: absolute;
+  inset: 42%;
+  border-radius: 50%;
+  background: var(--bg);
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.12);
+}
+.vinyle-joue [data-slot="player-now"] .now-cover { animation-play-state: running; }
+@keyframes vinyle-tourne { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .vinyle [data-slot="player-now"] .now-cover { animation: none; }
+}

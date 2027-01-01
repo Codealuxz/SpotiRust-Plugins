@@ -1,0 +1,1164 @@
+{
+  "format": 1,
+  "generated": "2027-01-01T02:28:02+00:00",
+  "plugins": [
+    {
+      "id": "arrondis",
+      "name": "Arrondis",
+      "version": "1.0.1",
+      "author": "Codealuxz",
+      "description": "Règle l'arrondi de tous les coins de l'interface d'un seul curseur : carré net, doux, ou tout en bulles.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "a16067d39484472c39a9de0faa3a5a28f031712b7761ee3b8d3a4c67e582c24d",
+          "size": 469
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "0112aaa470c3a4af95b76f3a9fbd226d1a0c8b0ca56acb0e2880aed55dc43ec1",
+          "size": 309
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "16fb871b6a6cad86fb6419667f685a15bc5b0a6e694a51ddd9bae83556201eab",
+          "size": 4163
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "cf2cdec8946008c7f376364d071299e183e1c60cb740ac970e8342047ef0580e",
+          "size": 290
+        }
+      ]
+    },
+    {
+      "id": "bitcrusher",
+      "name": "Bitcrusher",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Le son d'une vieille console : moins de bits, moins d'échantillons, du grain à volonté.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "c8e8068fe7cebf502d233ed9f5efb720f50ab840922f9b0b8c57317bd1297fa4",
+          "size": 8159
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "0daea6b966614cf0d2651bb7396bf3ade30f35ff8c16c0347a22d4aa6a00cc49",
+          "size": 53520
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "197d7ff489a77fa37d12e62381164d9515316eeb07f55b809804daea676c787f",
+          "size": 750
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "fccdcfcf118c463e48f50b7f3b0c0076d76356c295289341ae9a6124a77a9a68",
+          "size": 280
+        }
+      ]
+    },
+    {
+      "id": "chorus",
+      "name": "Chorus",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Double chaque voix d'un léger décalage qui ondule : le son s'épaissit et s'élargit, comme plusieurs guitares jouant ensemble.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "bfb6689636d45f61bb0c51f05c045917be47d9c362fbe8240af5c390bf8976f1",
+          "size": 655
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "87d8bcfe7a2fd99dff61168c7595eaddcceeec169f8a761b2592debb13a9a28a",
+          "size": 60578
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "66a714366d3b3bed9397b20c4564f2899c8e07ac0825ae509c5188bc9b76001a",
+          "size": 544
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "2f4e30184738d9f6cfcc967a920645e429a1b01bf4959e9609c51403aa8f67b9",
+          "size": 311
+        }
+      ]
+    },
+    {
+      "id": "compresseur",
+      "name": "Compresseur",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Rapproche les passages doux et les passages forts : tout s'entend au même niveau, idéal la nuit ou dans le bruit.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "12e66cae8af4629165f5ae28682684f658a28c73065ce91ef97572e018312711",
+          "size": 2003
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "3180dc204bb2397f40ea61213f32617adc4520d5c743fa86065e7ad0149c4f0c",
+          "size": 56746
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "71e55ab45aee7d2d9894f0bcdad2f02aaee42819d6bd9bced8d94fe3bc937cd4",
+          "size": 395
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "b914ac6d5bc8388519f0c682320d182c9cd2f5ee8e61847ad9a9ea6ec66db512",
+          "size": 307
+        }
+      ]
+    },
+    {
+      "id": "coup-de-de",
+      "name": "Coup de dé",
+      "version": "1.0.1",
+      "author": "Codealuxz",
+      "description": "Un bouton qui lance un titre au hasard parmi tous tes titres likés, même ceux que tu as oubliés.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "047f12224ee1ad7fa2460154f39c8a218b2d26ac06fb0dd78d5318bcb6b332d7",
+          "size": 2700
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "a40bdbc850580da5aa8e0cfc1e0b54a4e3574421275c0f848b8da45717915e6e",
+          "size": 1105
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "84c4e6e2c7b2a4e5c480d71f1332fea1cdf1c1e4aee381fbd43a353b8c5df813",
+          "size": 1563
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "a86bc8f2340e63240fdbd7d8a3fee9d1b67905788c65e25cf72c42b2906b523a",
+          "size": 288
+        }
+      ]
+    },
+    {
+      "id": "doublons",
+      "name": "Doublons",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Passe tes playlists au crible : le même titre ajouté deux fois, ou deux versions du même morceau. Un clic retire la copie en trop.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "30ddfdb308c0faa626a7de28edd61255e56bc3315faea8cd019668e686536434",
+          "size": 6784
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "fddd6189f64b2c17289b9e14f777e7094fc2b73489528037529db4569f8951a5",
+          "size": 512
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "472de09632fb4aaf876a56b472e93004c4d96936d866d2f02bf7fabcc6552869",
+          "size": 8072
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "7e6f8932a1849496b77607e34d6e250836c3e83c71c3cf5a649c369cdb42619a",
+          "size": 317
+        }
+      ]
+    },
+    {
+      "id": "echo-ping-pong",
+      "name": "Écho ping-pong",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Un écho qui rebondit de gauche à droite, calé en millisecondes, avec un retour assombri à chaque passage.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "f44996bae0e3b3beea7a0a60bba331bbdc319679325f586d0cac3a4f4ef5083f",
+          "size": 1011
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "e7b9453b64cefa51283b6be8a477c96cae170f8067e9248d6eeb59097ccc117a",
+          "size": 54485
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "b5173f951d676510edb7d85742d5e6464b7b2ca8a26e0526cf2d5ab16bc92e52",
+          "size": 448
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "e1dc48a47cacde275691a02350b27ca1625f28d6eed92347c89edda417cd6764",
+          "size": 308
+        }
+      ]
+    },
+    {
+      "id": "ecran-veille",
+      "name": "Écran de veille",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Treize scènes calculées en direct : trou noir, galaxie, arbre de lumière, Saturne, mer de nuit… En plein écran, d'un bouton ou tout seul après un moment. Les flèches changent la scène et les couleurs, le moindre autre geste te ramène où tu étais.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "a34b3057c537c90d6ea12eac49a6f81b1daa04ca31db0078a922c7a1173abd58",
+          "size": 46785
+        },
+        {
+          "path": "gl.js",
+          "sha256": "df6e58f1e25ac809059ef748f705d33e47ae8cf43dd190c79f1c5079272727c3",
+          "size": 6685
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "5b3cbb506564aeafd36e8a64ed018c52dba4bf4e53ec1e23d9cd47eb7e3d6c61",
+          "size": 3325
+        },
+        {
+          "path": "lumiere.js",
+          "sha256": "e4057ee372b19ae14e7820f31a0c1aefe2396a192d1a3d3831711a19199d90d0",
+          "size": 4839
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "715fa0dc5a4693f62448a01c39e603180d245f8a0fccfa78c22d21f9ab168f01",
+          "size": 4876
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "f772f9eb52c730a49fc7de03f5955e95f041458e4b781d114dac1a90c75fd406",
+          "size": 516
+        },
+        {
+          "path": "scenes-formes.js",
+          "sha256": "b552d06f8d726d7410fc610aef4e59bca7554f8d5e6aea04140a6a27611c5b3f",
+          "size": 20176
+        },
+        {
+          "path": "scenes-nuit.js",
+          "sha256": "02fa484ff9d06bce15afe7499ab837eb84e4a1404f2a84e52628a46f668ba574",
+          "size": 22485
+        },
+        {
+          "path": "style.css",
+          "sha256": "da89ba6fd06a9bcc44fd3d9090d77945941db741af40d9c3992d2791e5d9c855",
+          "size": 5389
+        },
+        {
+          "path": "veille.js",
+          "sha256": "a9de8f7a4cb7d1f94e457c3e61b4ed65f4330bded660d69cbcd863fde238b0e0",
+          "size": 15193
+        }
+      ]
+    },
+    {
+      "id": "egaliseur-piece",
+      "name": "Égaliseur de pièce",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Corrige le son de ta pièce et de tes enceintes à l'oreille : SpotiRust joue un son par bande, tu règles jusqu'à ce qu'elles sonnent toutes aussi fort.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "bfb08bfc14882c79ccd0a91043af638a1e563c1657502ae8397206a7a179ed48",
+          "size": 2320
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "16854ce95d03375813d065cee6ddcd69d96c593ef64424ca8e05f561a29638c4",
+          "size": 69573
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "60093f501480fa96a85345dd7287c545ff4a4b5dc0ed7d5540b049d43025bdca",
+          "size": 432
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "f00287126c0dd4b32db1c8e6127196126c670a98207d7aeca1e8e18b525304eb",
+          "size": 4957
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "d409ad210ae524d4299b3928fedf3f8f5afe5d572eb2893b3a730416a7a34cc3",
+          "size": 384
+        }
+      ]
+    },
+    {
+      "id": "elargisseur",
+      "name": "Élargisseur",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Écarte la stéréo sans toucher aux basses : la voix reste au centre, les guitares et les nappes s'ouvrent autour de toi.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "d8043fb9f69bcbfef30adddb22c69e5742bab263f05e511202165462644c3fc3",
+          "size": 1212
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "79d781cb191c0b45e2e2193483c10461ecef0cbc3fc626297ce586987f2989cb",
+          "size": 52954
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "f44b2fc0d5e20372b63afed71a59fa830d92cacdc6a8d28fb2b094b3aa964e5d",
+          "size": 382
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "3a0029d0de10708ff5d0ea909b8dd9df85817ddcb5014a6852baebbf4730b226",
+          "size": 315
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "name": "Mode focus",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Un bouton (ou Alt+F) range le menu et le panneau latéral : il ne reste que la page et la barre de lecture.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "3d0d1a7949b4dfab402263dc1ba5dee2e9686dd9d6a7f2f1acc9a4e0d039f0fd",
+          "size": 2526
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "0b5bb19990c5ab3c73be8a4cb1173d265161dcb71f5a6ee42a22fda5269fda32",
+          "size": 889
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "39f8c06af58b2f88a3b5470f8cc64fa85b34172f2fb74f4844d409cd504e7a6c",
+          "size": 1606
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "1d02faba774c0625bdda3c3fc68b672ad12a28c882603775ea39b0f70d9c3803",
+          "size": 318
+        }
+      ]
+    },
+    {
+      "id": "fond-anime",
+      "name": "Fond animé",
+      "version": "1.3.0",
+      "author": "Codealuxz",
+      "description": "Derrière la page, au choix : la pochette du titre, nette ou floutée, qui tourne lentement et change à chaque titre, ou des bulles floues à ses couleurs.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "5370a32f23b76a9897badab611632403b5f3801e0220b1f35848d3ba042c4d92",
+          "size": 1314
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "7e9baf7d1c14fabf970c3472becc0dd0b7d9126f2fb90503a47bd54c5bfc32f3",
+          "size": 379
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "25980885895001fc6cfda943d33595fbfbf39ab28ad2e46ce6aeb8b1d861fcb7",
+          "size": 12929
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "6b63c456ba926f7cc0847978ac22bbd7fde95accb894d4406898107e6748c99c",
+          "size": 345
+        }
+      ]
+    },
+    {
+      "id": "glyphe",
+      "name": "Glyphe",
+      "version": "1.1.0",
+      "author": "Codealuxz",
+      "description": "La pochette devient une mosaïque de glyphes tramés qui glissent au rythme du titre : chaque grosse caisse, caisse claire ou note pousse ses lignes. Un onglet sur PC, le plein écran sur téléphone, idéal en paysage. Le son n'est pas modifié.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "de17b5ee45c2f16e99d615f29dd5324cd0aff3712f3afa2cd53f4d48f99b7e82",
+          "size": 14447
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "0ad43f43b220348aeb3b0477c3978ec7946d87780b817f0c9d71f44b5ea5f50c",
+          "size": 70157
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "9b18f6c0b4426f15534d1d600771906a85d9b0638421b63d23e04e38ab4ac28b",
+          "size": 1321
+        },
+        {
+          "path": "moteur.js",
+          "sha256": "db7120369231490b39adf4be7c4d97230e137beb55f7629b7c43d6290d350e6c",
+          "size": 68744
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "c1c9e8f3174f43650019e2b1939fed2d7ac8d4014641acdf5d75d3874a11eed1",
+          "size": 4701
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "2bcc8ba3f1b2678684b23c22271f08ae8376b9c50bef54fba3bf0886a478ee0f",
+          "size": 477
+        },
+        {
+          "path": "scene.js",
+          "sha256": "62803c5a140b3246b8b52d4ed1dec9d5137a0f40e06518609281da4c107c7256",
+          "size": 6437
+        },
+        {
+          "path": "style.css",
+          "sha256": "4e8371b878a09c768309453cac1750b8548ea611e8ff455fc9f573751cc95f36",
+          "size": 3390
+        }
+      ]
+    },
+    {
+      "id": "lofi",
+      "name": "Lo-fi",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Ta musique sur une vieille cassette : bande étroite, pleurage, saturation et souffle. Ajoute un bouton dans la barre de lecture pour l'allumer d'un clic.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "887de24902c344d8ac18fa1b2d55fadbe5cba27640cd3259f7f9680aa90a0d16",
+          "size": 2647
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "2dbba558ba30eabea3df521eeccf67c7fb3aadc4dc9909779c561d4ad937a5a6",
+          "size": 64653
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "4a730e3b9144b30d9d5b2cd06f1b2f60ada86332a42db6ec61ed63e07b7f0b89",
+          "size": 630
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "b94bb03e7774dda8eca0c606f2e45e65b33457cbaccd31a08aac47d9ccce70b7",
+          "size": 1012
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "9991ae903c25aac99330d9bde715cc8c2fc293e2a9ba03766b65baa39561d9f6",
+          "size": 382
+        },
+        {
+          "path": "style.css",
+          "sha256": "5e987c7aac21c47554b5e285e5bf920d4c3a9b4c14a43758e0018c2d35f7ec39",
+          "size": 69
+        }
+      ]
+    },
+    {
+      "id": "mode-dj",
+      "name": "Mode DJ",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Mesure en direct le tempo et la tonalité du titre en cours (notation Camelot), les retient, et propose parmi les titres déjà analysés ceux qui s'enchaînent bien.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "b0792881ca43b645045dd7c8f78b0ec42d13c7063110f6898d5fc4085bc943ec",
+          "size": 2913
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "d4405776893137c5eca4952ef0625e1ebd0a4621751d1ddf8d353feeaade47f3",
+          "size": 77020
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "3cdcf79fe383fcbcd2db374cbb6fb5d297db3969f63e9de485580c30dcf69d78",
+          "size": 911
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "3a1cff19e1168f686493a9c10cc1228a246ab315cd2f58184ed6fb277471b3ff",
+          "size": 8407
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "20cf098d70f4cc5b7a85f573f365bd03f9d782f00eac40c5c71d18bd8df238a9",
+          "size": 375
+        }
+      ]
+    },
+    {
+      "id": "paroles-3d",
+      "name": "Paroles 3D",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Les paroles tournent au fil du chant sur un rouleau en relief, aux couleurs de la pochette. Trois styles, relief réglable, pictogrammes au fil des mots. Un onglet sur PC, le plein écran sur téléphone, idéal en paysage.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "couleur.js",
+          "sha256": "d4a0923f687b31039aed794a92ed508f7620a71e479b5435c75ae0a4d6339954",
+          "size": 2193
+        },
+        {
+          "path": "cover.svg",
+          "sha256": "5a611a64885a4142953c196fb900c03c9a9dcbb1eb413536f72a0373df8a2fff",
+          "size": 982
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "9d5ee1de3986ce4c522704c57d0960af348d847c5cf7a34763d7039b3d57f2e9",
+          "size": 457
+        },
+        {
+          "path": "paroles.js",
+          "sha256": "248b787fb8974666efc9acf5c9c5e3c038e70559bdb9bf3941e088678ae00aee",
+          "size": 5288
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "f468518ade3bbc3cc8b7e17dfab0569aa6d80370a9b313a1cff189668107f556",
+          "size": 6656
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "bcaaa48c74b743d35ff8097a2b4fe591f9e61245b518fd5985cbf40a5aeb6193",
+          "size": 435
+        },
+        {
+          "path": "rouleau.js",
+          "sha256": "3be9b2b980b4974b382160a41b4c79eb91ea008db733572b6a4cae63a820295b",
+          "size": 12114
+        },
+        {
+          "path": "scene.js",
+          "sha256": "62803c5a140b3246b8b52d4ed1dec9d5137a0f40e06518609281da4c107c7256",
+          "size": 6437
+        },
+        {
+          "path": "style.css",
+          "sha256": "5771c42f8d6d176e2c6887b9f085669301776b2e3de84248280317ffbde24ca6",
+          "size": 6466
+        },
+        {
+          "path": "symboles.js",
+          "sha256": "ebe5cd80bff24d8e17b4c0daeba39edac111b02e035deca341721581dce3aa91",
+          "size": 41997
+        }
+      ]
+    },
+    {
+      "id": "pochette-vinyle",
+      "name": "Pochette vinyle",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "La pochette de la barre de lecture devient un petit disque qui tourne pendant la lecture et s'arrête en douceur à la pause.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "1bdd5507b317ca8fe59eefc3b0730c0593f379dfb795046136bdd646a85f9c9f",
+          "size": 1214
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "f306e98e76f861caac296fcc7ea77cbe410017967638edf76c194668465a04b4",
+          "size": 379
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "ee6b3ed52b59be27dcedbdafcc59ebf8331c0706f2483090fb06aa3dee8f23df",
+          "size": 384
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "938396bf9eed9598b3b515a7ffdd6d100c6220ea32627ba4822c2c39a37324f8",
+          "size": 347
+        },
+        {
+          "path": "style.css",
+          "sha256": "836fac3e60d78d25959ea09c780ddd8cdf591dc222bb637a497ca655d25553da",
+          "size": 731
+        }
+      ]
+    },
+    {
+      "id": "sans-explicite",
+      "name": "Sans explicite",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Passe tout seul les titres marqués explicites. Pratique en voiture avec des enfants ou au travail.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "f908848571378029f2c07baa3e9f64cc77706aca942f5f1cc0fd86bf4e7deeff",
+          "size": 1979
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "cda97a1f6066b95d74e35ef0d9cb7eace85292d07c8ece844f96770b7eb968d3",
+          "size": 562
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "502deded270011cd2127100d4566f6cb32f0a3c3ef615ece6c3e092bbf5cefe6",
+          "size": 932
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "72a2b862406e86d9238be707dcecfba057b8917ac335436821f32049ff899bd5",
+          "size": 295
+        }
+      ]
+    },
+    {
+      "id": "sb-music",
+      "name": "Crossfade en secours",
+      "version": "1.1.0",
+      "author": "Codealuxz",
+      "description": "Quand Spotify bloque l'app ou ne joint plus son lecteur, le titre lancé est cherché et lu sur Crossfade. Demande un compte Crossfade.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "024729a61c0317d2068cccc61c9676d6c9d5235e376f844afaeca946e6dd981d",
+          "size": 939
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "99daa1b9f5b3f1ec9f0fd9fe6a3d7418ebbd832de418cf541ad889d98e8d5684",
+          "size": 785
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "267d4f7099521e0aea674684a84346489e3ddb881bde78a730c97cffa27d27ed",
+          "size": 13868
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "e171f281b8385e0ac1c8e5b0263561b2b46a19b7e48f266fcad49aa4b77467ec",
+          "size": 359
+        }
+      ]
+    },
+    {
+      "id": "session",
+      "name": "Session d'écoute",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Compte les titres et le temps écoutés depuis l'ouverture, avec une page dans les réglages. Exemple de plugin d'interface, sans effet audio.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "6dde32550fdb1b15c7eefa187620db726591f96223ae6350fa5e14f9461eebdd",
+          "size": 5546
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "9100872a5089954df4debba4a421f51bb72ea5471f25a9e773219c25ec8e70c0",
+          "size": 535
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "e1145cdf1d513c1f0ffda406253a35e031d42023bddf6acd086fc05da47bee2a",
+          "size": 2782
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "c7bb4e4c302f7ab4052acb73a79ebb9b4c5d0a4925ceb17a45dca30258da0827",
+          "size": 334
+        }
+      ]
+    },
+    {
+      "id": "themes",
+      "name": "Thèmes",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Six ambiances complètes pour l'interface, du papier clair au terminal vert, avec leurs propres couleurs de texte et de fond.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "feb1b675babcfe63410f72b79349bf21ad9742f20e89813df3310523e6405fd3",
+          "size": 2352
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "c6fc44dca1d2597eb2e0ccd8ad209964aaac3140e9575ff4e329c1b61b82e269",
+          "size": 594
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "8b9793a6d15860903fdc5b9777146254b786592aabfc2d3638241ed0d15f2975",
+          "size": 3857
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "a841be5b63b3524b80660260454d4ca082a3091e9e10905faa729af06e025adf",
+          "size": 306
+        }
+      ]
+    },
+    {
+      "id": "trackpad-haut-parleur",
+      "name": "Trackpad haut-parleur",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Joue la musique avec le moteur du trackpad Force Touch, sans haut-parleurs : mélodie, voix et batterie, un peu robotiques. Mac seulement. D'après NoSpeaker, de Cody Collier.",
+      "homepage": "https://github.com/os6/nospeaker",
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "f2d1d5628593a0e1afc4deb503df614833b7146e080c69cf611dbb9e4f865ff7",
+          "size": 1384
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "1ca4dca1be2de428d98de447b918dab00e5d183350ad3a257c360f99611c509e",
+          "size": 84283
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "5de2f8b1743f6f75da2cad8d89ce34925647345a75c05d9fefb6d579180d53c1",
+          "size": 516
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "96adcfcca94b19f3fd95a32ca2add7a1df3504c6bde5bb38bb87c1218b0fd6f3",
+          "size": 6105
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "6c5bc4a81d6785d8ef00bd944f880cae53a41b59443b141bd3460e7b67f6b67d",
+          "size": 490
+        }
+      ]
+    },
+    {
+      "id": "tremolo",
+      "name": "Trémolo",
+      "version": "1.0.0",
+      "author": "SpotiRust",
+      "description": "Le volume ondule au rythme d'un oscillateur, avec un écart stéréo qui fait tourner le son.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "636a13e99e7216c107a22526b7aedafb57b9fc4a8179c479fb9b618c32feab9a",
+          "size": 2653
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "fa9ea1d4ec21d41ed3dc7668dcefaba19dc6d2125e6a67d4f523d5084a524859",
+          "size": 59493
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "41965576c62b28f2a36dc9d513f47c8ec4f0f209f7f90f950dba7ed357e9b9eb",
+          "size": 484
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "962a7cf317a2d51f7263b81a8657a38678495b06415dcf0d2a7d693bc2302be3",
+          "size": 278
+        }
+      ]
+    },
+    {
+      "id": "visualiseur",
+      "name": "Visualiseur",
+      "version": "1.0.1",
+      "author": "Codealuxz",
+      "description": "Le son en image : barres, onde ou cercle autour de la pochette, dans un onglet plein écran et dans la barre de lecture. Le son passe sans être modifié.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "effet",
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "3f855bd1b90f08d6bc7c8f32e89efdee1ccc1c382dbd1477c3a2b246c28f131b",
+          "size": 6411
+        },
+        {
+          "path": "effect.wasm",
+          "sha256": "41f6403d918274d0ee1823bd398e80fb8840e76c48a867122a0a359b078d686e",
+          "size": 68213
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "7bddc5315521704fbe9c9fd4d9ab2604033e205ed3593a44d823a3e68174a4c8",
+          "size": 1964
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "b7d9ba6e922e8b5965b52bd22c73ba3d4bdfbdfb43386ee7f94895f1c997db45",
+          "size": 8294
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "11a16cf3f992773b1923ef1abe39fe0f5a2a514a5cbc78ba26bbb8ebab72bc06",
+          "size": 371
+        }
+      ]
+    },
+    {
+      "id": "volume-nuit",
+      "name": "Volume de nuit",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Le soir venu, le volume ne dépasse plus le plafond que tu as choisi. Le matin, tu retrouves ton volume.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "5504e64fcd3f3347a55b83864500ac6f4d7d62da5ef8121cfa4192b148cdf2a9",
+          "size": 6110
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "c34676a958b1bd8e6e56b5152ddcfa4410a1668176eb958fa07f7953335e95d8",
+          "size": 396
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "1b078ce55904842df480e7a63d5cea635c2edef36858848522228610c834452d",
+          "size": 2099
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "77f53675846f340d18491f72278800bb0eee21ab2343a3e5fee2bff1d5a5979c",
+          "size": 297
+        }
+      ]
+    },
+    {
+      "id": "zappes",
+      "name": "Titres zappés",
+      "version": "1.0.0",
+      "author": "Codealuxz",
+      "description": "Retient les titres que tu passes avant la moitié et ajoute un onglet qui les classe : de quoi faire le ménage dans tes playlists.",
+      "homepage": null,
+      "icon": "icon.svg",
+      "image": "cover.svg",
+      "platforms": [
+        "desktop",
+        "mobile"
+      ],
+      "publisher": "Codealuxz",
+      "kinds": [
+        "interface"
+      ],
+      "files": [
+        {
+          "path": "cover.svg",
+          "sha256": "dcf0c91f6ee41478435a55a35e735fd046810d10acbcb76a7481956b65eb6e53",
+          "size": 1608
+        },
+        {
+          "path": "icon.svg",
+          "sha256": "88223e127ad3c6e5f3d3de8bb2858cc0730c0b2029c3655d823d272b2cff1482",
+          "size": 402
+        },
+        {
+          "path": "plugin.js",
+          "sha256": "e8b95db1a715a0700386d728eac665772a91a04cfa07234269aded114745c1be",
+          "size": 3615
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "9645e9cc1d9ecd3f6a764078ff7edf3ff717143859c4e9b751dad214ccff401e",
+          "size": 319
+        }
+      ]
+    }
+  ]
+}

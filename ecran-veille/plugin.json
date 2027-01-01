@@ -1,0 +1,12 @@
+{
+  "id": "ecran-veille",
+  "name": "Écran de veille",
+  "version": "1.0.0",
+  "author": "Codealuxz",
+  "description": "Treize scènes calculées en direct : trou noir, galaxie, arbre de lumière, Saturne, mer de nuit… En plein écran, d'un bouton ou tout seul après un moment. Les flèches changent la scène et les couleurs, le moindre autre geste te ramène où tu étais.",
+  "platforms": ["desktop", "mobile"],
+  "script": "plugin.js",
+  "style": "style.css",
+  "icon": "icon.svg",
+  "image": "cover.svg"
+}

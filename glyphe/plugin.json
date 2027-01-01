@@ -1,0 +1,12 @@
+{
+  "id": "glyphe",
+  "name": "Glyphe",
+  "version": "1.1.0",
+  "author": "Codealuxz",
+  "description": "La pochette devient une mosaïque de glyphes tramés qui glissent au rythme du titre : chaque grosse caisse, caisse claire ou note pousse ses lignes. Un onglet sur PC, le plein écran sur téléphone, idéal en paysage. Le son n'est pas modifié.",
+  "effect": "effect.wasm",
+  "script": "plugin.js",
+  "style": "style.css",
+  "icon": "icon.svg",
+  "image": "cover.svg"
+}
