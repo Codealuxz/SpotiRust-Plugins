@@ -1,0 +1,10 @@
+/* ███  BRANCHEMENTS (réglages du plugin)  ███ */
+
+.memoire-ia { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+.memoire-ia-ligne { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 16px; }
+.memoire-ia-texte { display: grid; gap: 2px; min-width: 0; }
+.memoire-ia-texte strong { font-size: 14px; font-weight: 600; }
+
+/* Le texte à copier reste visible : on sait ce qu'on colle dans son terminal */
+.memoire-ia-code { grid-column: 1 / -1; max-height: 210px; margin: 0; padding: 12px 14px; overflow: auto; overscroll-behavior: contain; border-radius: 12px; background: var(--raised); color: var(--muted); font: 12px/1.55 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; user-select: text; }
+.memoire-ia-effacer { justify-self: start; }
